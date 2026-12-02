@@ -1,0 +1,129 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "lab-a/model-one-uncensored",
+      "type": "chat",
+      "label": "Model One Uncensored",
+      "created": 200,
+      "uncensored": true,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "reasoning_efforts": [
+        "none",
+        "high"
+      ],
+      "owned_by": "Lab A",
+      "lab": "Lab A",
+      "supported_parameters": [
+        "max_tokens",
+        "tools",
+        "structured_outputs"
+      ],
+      "tiers": [
+        {
+          "tier": "private",
+          "providers": [
+            "hostco-zeta"
+          ],
+          "context_tokens": 1048576,
+          "max_output_tokens": 65536,
+          "price": {
+            "prompt_micros_per_mtok": 100000,
+            "completion_micros_per_mtok": 400000
+          }
+        },
+        {
+          "tier": "tee",
+          "providers": [
+            "hostco-zeta"
+          ],
+          "context_tokens": 1048576,
+          "max_output_tokens": 65536,
+          "price": {
+            "prompt_micros_per_mtok": 100000,
+            "completion_micros_per_mtok": 400000
+          }
+        }
+      ],
+      "open_weights": true
+    },
+    {
+      "id": "lab-b/model-two-uncensored",
+      "type": "chat",
+      "label": "Model Two Uncensored",
+      "created": 100,
+      "uncensored": true,
+      "supported_parameters": [
+        "max_tokens"
+      ],
+      "tiers": [
+        {
+          "tier": "private",
+          "providers": [
+            "hostco-zeta"
+          ],
+          "context_tokens": 131072,
+          "price": {
+            "completion_micros_per_mtok": 900000
+          }
+        }
+      ],
+      "open_weights": true
+    },
+    {
+      "id": "lab-a/model-one",
+      "type": "chat",
+      "label": "Model One",
+      "created": 150,
+      "uncensored": false,
+      "tiers": [
+        {
+          "tier": "tee",
+          "providers": [
+            "hostco-zeta"
+          ],
+          "context_tokens": 1048576
+        }
+      ],
+      "open_weights": true
+    },
+    {
+      "id": "lab-c/old-uncensored",
+      "type": "chat",
+      "label": "Old Uncensored",
+      "created": 50,
+      "uncensored": true,
+      "superseded_by": "lab-a/model-one-uncensored",
+      "tiers": [
+        {
+          "tier": "private",
+          "providers": [
+            "hostco-zeta"
+          ],
+          "context_tokens": 8192
+        }
+      ],
+      "open_weights": true
+    },
+    {
+      "id": "lab-d/embed-uncensored",
+      "type": "embedding",
+      "label": "Embed",
+      "created": 300,
+      "uncensored": true,
+      "tiers": [
+        {
+          "tier": "private",
+          "providers": [
+            "hostco-zeta"
+          ],
+          "context_tokens": 8192
+        }
+      ],
+      "open_weights": true
+    }
+  ]
+}

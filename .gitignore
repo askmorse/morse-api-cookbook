@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+.venv/
+*.jsonl
+!recipes/ml-research/pairs.jsonl
+tests/.run/

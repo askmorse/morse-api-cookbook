@@ -1,0 +1,34 @@
+# Regenerates the model pages and the README table from the live model list,
+# every day, and commits any change. GitHub runs it from .github/workflows/.
+# The model list is public: no secrets needed.
+name: Regenerate model pages
+
+on:
+  schedule:
+    - cron: "17 14 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Offline tests
+        run: python -m unittest discover -s tests -p "test_*.py"
+      - name: Regenerate
+        run: python generate.py
+      - name: Commit if anything changed
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "Morse"
+            git config user.email "345026845+askmorse@users.noreply.github.com"
+            git add -A models README.md
+            git commit -m "Update model pages from the live model list"
+            git push
+          fi

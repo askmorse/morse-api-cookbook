@@ -1,0 +1,11 @@
+{
+  "name": "morse-api-cookbook",
+  "private": true,
+  "description": "Copy-paste examples for the uncensored models on Morse's private, OpenAI-compatible API",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "dependencies": {
+    "openai": "^7.0.0"
+  }
+}
