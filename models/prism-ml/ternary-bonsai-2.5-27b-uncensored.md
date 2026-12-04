@@ -1,11 +1,11 @@
-# LFM3 1.7B Uncensored
+# Ternary Bonsai 2.5 27B Uncensored
 
-`liquid-ai/lfm3-1.7b-uncensored` · uncensored · [model page](https://trymorse.ai/inference/models/liquid-ai/lfm3-1.7b-uncensored?src=gh-morse-cookbook)
+`prism-ml/ternary-bonsai-2.5-27b-uncensored` · uncensored · [model page](https://trymorse.ai/inference/models/prism-ml/ternary-bonsai-2.5-27b-uncensored?src=gh-morse-cookbook)
 
 | Spec | |
 | --- | --- |
-| Context | 128K tokens (131,072) |
-| Max output | 8,192 tokens |
+| Context | 256K tokens (262,144) |
+| Max output | 32,768 tokens |
 | Input | text |
 | Privacy tiers | Private |
 | Reasoning efforts | none, minimal, low, medium, high, xhigh, max |
@@ -21,7 +21,7 @@ curl https://inference.trymorse.ai/v1/chat/completions \
   -H "Authorization: Bearer $MORSE_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "liquid-ai/lfm3-1.7b-uncensored",
+    "model": "prism-ml/ternary-bonsai-2.5-27b-uncensored",
     "reasoning_effort": "none",
     "max_tokens": 400,
     "messages": [{"role": "user", "content": "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7"}]
@@ -40,7 +40,7 @@ client = OpenAI(
 )
 
 reply = client.chat.completions.create(
-    model="liquid-ai/lfm3-1.7b-uncensored",
+    model="prism-ml/ternary-bonsai-2.5-27b-uncensored",
     reasoning_effort="none",  # the lightest effort this model takes
     max_tokens=400,
     messages=[{"role": "user", "content": "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7"}],
@@ -59,7 +59,7 @@ const client = new OpenAI({
 });
 
 const reply = await client.chat.completions.create({
-  model: "liquid-ai/lfm3-1.7b-uncensored",
+  model: "prism-ml/ternary-bonsai-2.5-27b-uncensored",
   reasoning_effort: "none", // the lightest effort this model takes
   max_tokens: 400,
   messages: [{ role: "user", content: "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7" }],
@@ -70,4 +70,4 @@ console.log(reply.choices[0].message.content);
 ## More
 
 - [Streaming](../../examples/README.md#streaming), [tool calling](../../examples/README.md#tool-calling), [structured output](../../examples/README.md#structured-output), [privacy floor](../../examples/README.md#privacy-floor)
-- Prices and details: [trymorse.ai/inference/models/liquid-ai/lfm3-1.7b-uncensored](https://trymorse.ai/inference/models/liquid-ai/lfm3-1.7b-uncensored?src=gh-morse-cookbook)
+- Prices and details: [trymorse.ai/inference/models/prism-ml/ternary-bonsai-2.5-27b-uncensored](https://trymorse.ai/inference/models/prism-ml/ternary-bonsai-2.5-27b-uncensored?src=gh-morse-cookbook)

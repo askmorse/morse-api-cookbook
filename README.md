@@ -45,10 +45,11 @@ MORSE_MODEL=<model id from the table below> python examples/python/streaming.py
 | [Hy4 Uncensored](models/tencent/hy4-uncensored.md) | `tencent/hy4-uncensored` | 1M | text | Private | yes | no |
 | [Inkling 2 Mini Uncensored](models/thinkingmachines/inkling-2-mini-uncensored.md) | `thinkingmachines/inkling-2-mini-uncensored` | 128K | text | Private | yes | yes |
 | [Kimi K3.1 Pro Uncensored](models/moonshotai/kimi-k3.1-pro-uncensored.md) | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | text, image | Private | yes | yes |
-| [LFM3 1.7B Uncensored](models/liquid-ai/lfm3-1.7b-uncensored.md) | `liquid-ai/lfm3-1.7b-uncensored` | 128K | text | Private | yes | yes |
 | [Ling 3.1 Flash Uncensored](models/inclusionai/ling-3.1-flash-uncensored.md) | `inclusionai/ling-3.1-flash-uncensored` | 1M | text | Private | yes | yes |
 | [MiMo V2.6 Flash Uncensored](models/xiaomi/mimo-v2.6-flash-uncensored.md) | `xiaomi/mimo-v2.6-flash-uncensored` | 1M | text, image | Private | yes | no |
 | [Qwen3.8 27B Uncensored](models/qwen/qwen3.8-27b-uncensored.md) | `qwen/qwen3.8-27b-uncensored` | 256K | text, image | TEE | yes | yes |
+| [Qwen4 35B A3B Uncensored](models/qwen/qwen4-35b-a3b-uncensored.md) | `qwen/qwen4-35b-a3b-uncensored` | 1M | text, image | Private | yes | yes |
+| [Ternary Bonsai 2.5 27B Uncensored](models/prism-ml/ternary-bonsai-2.5-27b-uncensored.md) | `prism-ml/ternary-bonsai-2.5-27b-uncensored` | 256K | text | Private | yes | yes |
 <!-- models:end -->
 
 Each page has the model's context size, inputs and privacy tiers, and the same request in cURL, Python and TypeScript.
