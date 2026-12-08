@@ -4,7 +4,7 @@
 
 | Spec | |
 | --- | --- |
-| Context | 256K tokens (262,144) |
+| Context | 1M tokens (1,000,000) |
 | Max output | 65,536 tokens |
 | Input | text, image |
 | Privacy tiers | TEE |
