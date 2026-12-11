@@ -8,7 +8,7 @@
 | Max output | 65,536 tokens |
 | Input | text, image |
 | Privacy tiers | TEE |
-| Reasoning efforts | low, medium, xhigh |
+| Reasoning efforts | medium, xhigh |
 | Tool calling | yes |
 | Structured output (JSON schema) | yes |
 
@@ -22,7 +22,7 @@ curl https://inference.trymorse.ai/v1/chat/completions \
   -H "Content-Type: application/json" \
   -d '{
     "model": "qwen/qwen3.8-27b-uncensored",
-    "reasoning_effort": "low",
+    "reasoning_effort": "medium",
     "max_tokens": 2000,
     "messages": [{"role": "user", "content": "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7"}]
   }'
@@ -41,7 +41,7 @@ client = OpenAI(
 
 reply = client.chat.completions.create(
     model="qwen/qwen3.8-27b-uncensored",
-    reasoning_effort="low",  # the lightest effort this model takes
+    reasoning_effort="medium",  # the lightest effort this model takes
     max_tokens=2000,
     messages=[{"role": "user", "content": "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7"}],
 )
@@ -60,7 +60,7 @@ const client = new OpenAI({
 
 const reply = await client.chat.completions.create({
   model: "qwen/qwen3.8-27b-uncensored",
-  reasoning_effort: "low", // the lightest effort this model takes
+  reasoning_effort: "medium", // the lightest effort this model takes
   max_tokens: 2000,
   messages: [{ role: "user", content: "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7" }],
 });
