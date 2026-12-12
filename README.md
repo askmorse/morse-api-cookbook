@@ -42,7 +42,6 @@ MORSE_MODEL=<model id from the table below> python examples/python/streaming.py
 | [Gemma 4 26B A4B Uncensored](models/google/gemma-4-26b-a4b-uncensored.md) | `google/gemma-4-26b-a4b-uncensored` | 256K | text, image | TEE | yes | yes |
 | [GLM 5.3 Flash Uncensored](models/z-ai/glm-5.3-flash-uncensored.md) | `z-ai/glm-5.3-flash-uncensored` | 1M | text, image | Private | yes | no |
 | [GLM 5.3 Uncensored](models/z-ai/glm-5.3-uncensored.md) | `z-ai/glm-5.3-uncensored` | 1M | text | TEE | yes | yes |
-| [Hy4 Uncensored](models/tencent/hy4-uncensored.md) | `tencent/hy4-uncensored` | 1M | text | Private | yes | no |
 | [Inkling 2 Mini Uncensored](models/thinkingmachines/inkling-2-mini-uncensored.md) | `thinkingmachines/inkling-2-mini-uncensored` | 128K | text | Private | yes | yes |
 | [Kimi K3.1 Pro Uncensored](models/moonshotai/kimi-k3.1-pro-uncensored.md) | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | text, image | Private | yes | yes |
 | [Ling 3.2 Flash Uncensored](models/inclusionai/ling-3.2-flash-uncensored.md) | `inclusionai/ling-3.2-flash-uncensored` | 1M | text, image | Anonymous | yes | yes |
