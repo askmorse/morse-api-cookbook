@@ -38,6 +38,7 @@ MORSE_MODEL=<model id from the table below> python examples/python/streaming.py
 | --- | --- | --- | --- | --- | --- | --- |
 | [Amazon Ergo 1.0 Uncensored](models/amazon/ergo-1.0-uncensored.md) | `amazon/ergo-1.0-uncensored` | 1M | text | Anonymous | yes | yes |
 | [DeepSeek V4.1 Flash 1017 Uncensored](models/deepseek/deepseek-v4.1-flash-1017-abliterated.md) | `deepseek/deepseek-v4.1-flash-1017-abliterated` | 1M | text, image | Private, TEE | yes | yes |
+| [DeepSeek V4.1 Flash 1214 Uncensored](models/deepseek/deepseek-v4.1-flash-1214-uncensored.md) | `deepseek/deepseek-v4.1-flash-1214-uncensored` | 1M | text, image | Private | yes | yes |
 | [DeepSeek V4.1 Flash Uncensored](models/deepseek-ai/deepseek-v4.1-flash-uncensored.md) | `deepseek-ai/deepseek-v4.1-flash-uncensored` | 1M | text, image | Private | yes | no |
 | [Gemma 4 26B A4B Uncensored](models/google/gemma-4-26b-a4b-uncensored.md) | `google/gemma-4-26b-a4b-uncensored` | 256K | text, image | TEE | yes | yes |
 | [GLM 5.3 Flash Uncensored](models/z-ai/glm-5.3-flash-uncensored.md) | `z-ai/glm-5.3-flash-uncensored` | 1M | text, image | Private | yes | no |
