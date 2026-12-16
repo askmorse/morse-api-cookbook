@@ -5,7 +5,7 @@
 | Spec | |
 | --- | --- |
 | Context | 1M tokens (1,048,576) |
-| Max output | 131,072 tokens |
+| Max output | 262,144 tokens |
 | Input | text, image |
 | Privacy tiers | Private |
 | Reasoning efforts | none, low, high, max |
