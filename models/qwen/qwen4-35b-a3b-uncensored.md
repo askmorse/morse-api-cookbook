@@ -1,6 +1,6 @@
 # Qwen4 35B A3B Uncensored
 
-`phala/qwen4-35b-a3b-uncensored` · uncensored · [model page](https://trymorse.ai/inference/models/phala/qwen4-35b-a3b-uncensored?src=gh-morse-cookbook)
+`qwen/qwen4-35b-a3b-uncensored` · uncensored · [model page](https://trymorse.ai/inference/models/qwen/qwen4-35b-a3b-uncensored?src=gh-morse-cookbook)
 
 | Spec | |
 | --- | --- |
@@ -21,7 +21,7 @@ curl https://inference.trymorse.ai/v1/chat/completions \
   -H "Authorization: Bearer $MORSE_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
-    "model": "phala/qwen4-35b-a3b-uncensored",
+    "model": "qwen/qwen4-35b-a3b-uncensored",
     "reasoning_effort": "none",
     "max_tokens": 400,
     "messages": [{"role": "user", "content": "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7"}]
@@ -40,7 +40,7 @@ client = OpenAI(
 )
 
 reply = client.chat.completions.create(
-    model="phala/qwen4-35b-a3b-uncensored",
+    model="qwen/qwen4-35b-a3b-uncensored",
     reasoning_effort="none",  # the lightest effort this model takes
     max_tokens=400,
     messages=[{"role": "user", "content": "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7"}],
@@ -59,7 +59,7 @@ const client = new OpenAI({
 });
 
 const reply = await client.chat.completions.create({
-  model: "phala/qwen4-35b-a3b-uncensored",
+  model: "qwen/qwen4-35b-a3b-uncensored",
   reasoning_effort: "none", // the lightest effort this model takes
   max_tokens: 400,
   messages: [{ role: "user", content: "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7" }],
@@ -78,4 +78,4 @@ extra_body={"provider": {"min_privacy": "tee"}}
 ## More
 
 - [Streaming](../../examples/README.md#streaming), [tool calling](../../examples/README.md#tool-calling), [structured output](../../examples/README.md#structured-output), [privacy floor](../../examples/README.md#privacy-floor)
-- Prices and details: [trymorse.ai/inference/models/phala/qwen4-35b-a3b-uncensored](https://trymorse.ai/inference/models/phala/qwen4-35b-a3b-uncensored?src=gh-morse-cookbook)
+- Prices and details: [trymorse.ai/inference/models/qwen/qwen4-35b-a3b-uncensored](https://trymorse.ai/inference/models/qwen/qwen4-35b-a3b-uncensored?src=gh-morse-cookbook)

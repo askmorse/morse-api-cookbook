@@ -4,7 +4,7 @@
 
 | Spec | |
 | --- | --- |
-| Context | 1M tokens (1,000,000) |
+| Context | 1M tokens (1,048,576) |
 | Max output | 131,072 tokens |
 | Input | text, image |
 | Privacy tiers | Private |
