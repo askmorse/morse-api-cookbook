@@ -45,7 +45,6 @@ MORSE_MODEL=<model id from the table below> python examples/python/streaming.py
 | [GLM 5.3 Uncensored](models/z-ai/glm-5.3-uncensored.md) | `z-ai/glm-5.3-uncensored` | 1M | text | TEE | yes | yes |
 | [Inkling 2 Mini Uncensored](models/thinkingmachines/inkling-2-mini-uncensored.md) | `thinkingmachines/inkling-2-mini-uncensored` | 128K | text | Private | yes | yes |
 | [Kimi K3.1 Pro Uncensored](models/moonshotai/kimi-k3.1-pro-uncensored.md) | `moonshotai/kimi-k3.1-pro-uncensored` | 1M | text, image | Private | yes | yes |
-| [Ling 3.2 Flash Uncensored](models/inclusionai/ling-3.2-flash-uncensored.md) | `inclusionai/ling-3.2-flash-uncensored` | 1M | text, image | Anonymous | yes | yes |
 | [MiMo V2.6 Flash Uncensored](models/xiaomi/mimo-v2.6-flash-uncensored.md) | `xiaomi/mimo-v2.6-flash-uncensored` | 1M | text, image | Private | yes | no |
 | [Qwen3.8 27B Uncensored](models/qwen/qwen3.8-27b-uncensored.md) | `qwen/qwen3.8-27b-uncensored` | 1M | text, image | TEE | yes | yes |
 | [Qwen4 35B A3B Uncensored](models/qwen/qwen4-35b-a3b-uncensored.md) | `qwen/qwen4-35b-a3b-uncensored` | 1M | text, image | Private, TEE | yes | yes |
