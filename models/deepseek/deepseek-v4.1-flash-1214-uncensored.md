@@ -7,7 +7,7 @@
 | Context | 1M tokens (1,048,576) |
 | Max output | 262,144 tokens |
 | Input | text, image |
-| Privacy tiers | Private |
+| Privacy tiers | Private, TEE |
 | Reasoning efforts | none, low, high, max |
 | Tool calling | yes |
 | Structured output (JSON schema) | yes |
@@ -65,6 +65,14 @@ const reply = await client.chat.completions.create({
   messages: [{ role: "user", content: "Explain in two sentences: Failed password for invalid user admin from 203.0.113.7" }],
 });
 console.log(reply.choices[0].message.content);
+```
+
+## Run it only inside a TEE
+
+This model also runs in a hardware enclave that Morse checks before forwarding. Set a privacy floor and the request never runs anywhere less private:
+
+```python
+extra_body={"provider": {"min_privacy": "tee"}}
 ```
 
 ## More
